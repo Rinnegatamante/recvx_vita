@@ -49,6 +49,12 @@ Port of Resident Evil: Code Veronica X for PSVita based off [the decompilation](
 
 ## Changelog
 
+### v.1.5.1
+
+- Added "Analog Run" option to make walk/run feature be bound to how much you steer your left analog. Works only with Modern controls.
+- Fixed a bug causing inverted controls in certain rooms after specific events when using first or third person camera.
+- Fixed the sniper rifle filter to cover only the 4:3 area when in widescreen.
+
 ### v.1.5
 
 - Fixed a bug causing the player position to not always be correct in the map view.
